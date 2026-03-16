@@ -5,34 +5,34 @@ const port = 3000
 
 const postBlog = [
     {
-        titolo: "",
-        contenuto: "",
+        titolo: "Vacanza al mare",
+        contenuto: "Sono stato al mare con la famiglia.",
         immagine: "",
-        tags: []
+        tags: ["sole", "mare"]
     },
     {
-        titolo: "",
-        contenuto: "",
+        titolo: "montagna",
+        contenuto: "Sono stato in montagna",
         immagine: "",
-        tags: []
+        tags: ["montagna", "panorama", "viaggio"]
     },
     {
-        titolo: "",
-        contenuto: "",
+        titolo: "Lavoro",
+        contenuto: "La mia giornata a lavoro",
         immagine: "",
-        tags: []
+        tags: ["lavoro", "mattina"]
     },
     {
-        titolo: "",
-        contenuto: "",
+        titolo: "Cena fuori",
+        contenuto: "Cena al ristorante giapponese",
         immagine: "",
-        tags: []
+        tags: ["ramen", "sushi"]
     },
     {
-        titolo: "",
-        contenuto: "",
+        titolo: "Boh",
+        contenuto: "Non so che scrivere",
         immagine: "",
-        tags: []
+        tags: ["help", "scherzo"]
     }
 ]
 
